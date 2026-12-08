@@ -346,7 +346,7 @@
     "wishlist.add": "Hinzufügen",
     "wishlist.hint": "Orte werden automatisch entfernt, sobald du eine Bewertungskarte mit demselben Namen erstellst.",
     "wishlist.create_entry": "Eintrag erstellen…",
-    "wishlist.remove": "Ausgewählten entfernen",
+    "wishlist.remove": "Entfernen",
     "wishlist.already_rated_title": "Bereits bewertet",
     "wishlist.already_rated_message": "Für „{name}“ gibt es bereits eine Bewertungskarte.",
     "wishlist.already_listed_title": "Bereits auf der Liste",

@@ -221,9 +221,10 @@ A few of these tools are also available as Android apps in the sister repository
 
 | App | What it does |
 | --- | --- |
-| [ERICards Collector](https://github.com/badyherz/SimpleAndroid/tree/main/ERICards_Collector) | Look up and collect ERICards, UN numbers, ADR classes and GHS H/P statements. |
+| [ERICards Collector](https://github.com/badyherz/SimpleAndroid/tree/main/ERICards_Collector) | Collect ERICards, track your collection and learn about them. |
+| [TravelLog Companion](https://github.com/badyherz/SimpleAndroid/tree/main/TravelLogCompanion) | Rate places, collect memories and organize your travel experiences. |
 
-All apps need Android 13 (API 33) or newer and work offline. Download the `.apk` from the [releases of SimpleAndroid](https://github.com/badyherz/SimpleAndroid/releases).
+All apps need Android 13 (API 33) or newer. Download via. F-Droid (**[Add the repository](https://fdroid.link/#https://badyherz.github.io/SimpleAndroid/fdroid/repo?fingerprint=3BC7D07C9C5597DCCD592D513A1D4C4212B22136622D20CA30F6DFC1DACA3030)**) or download the `.apk` from the [releases of SimpleAndroid](https://github.com/badyherz/SimpleAndroid/releases).
 
 <br>
 
